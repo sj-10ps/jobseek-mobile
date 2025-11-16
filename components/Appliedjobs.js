@@ -23,7 +23,7 @@ const Appliedjobs = () => {
     <View style={styles.card}>
       <View style={styles.header}>
         <Image
-          source={{ uri: `${IP}/media/profile/${item.job.company.logo}` || "" }}
+          source={{ uri: `${item.job.company.logo}` || "" }}
           style={styles.logo}
         />
    

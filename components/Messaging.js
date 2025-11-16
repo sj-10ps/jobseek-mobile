@@ -25,13 +25,13 @@ const Messaging = () => {
         
         return(
     <TouchableOpacity style={styles.userItem}  onPress={()=>navigator('messagingarea',{name:item.userdetails.firstname,receiverId:item._id})}>
-      <Image source={item.userdetails.image?{uri:`${IP}/media/profile/${item.userdetails.image}`}:icon} style={styles.profileImage} />
+      <Image source={item.userdetails.image?{uri:`${item.userdetails.image}`}:icon} style={styles.profileImage} />
       <Text style={styles.userName}>{item.userdetails?.firstname} {item.userdetails?.lastname}</Text>
     </TouchableOpacity>
   )    }else{
     return(
          <TouchableOpacity style={styles.userItem}  onPress={()=>navigator('messagingarea',{name:item.companydetails.name,receiverId:item._id})}>
-       <Image source={item.companydetails.logo?{uri:`${IP}/media/profile/${item.companydetails.logo}`}:icon} style={styles.profileImage} />
+       <Image source={item.companydetails.logo?{uri:`${item.companydetails.logo}`}:icon} style={styles.profileImage} />
       <Text style={styles.userName}>{item.companydetails.name}</Text>
     </TouchableOpacity>
 

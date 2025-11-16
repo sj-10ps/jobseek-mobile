@@ -25,7 +25,7 @@ const Comments = ({postid,onback}) => {
 
   const renderItem = ({ item }) => (
     <View style={styles.commentCard}>
-      <Image source={{ uri:`${IP}/media/profile/${item.authorImage}` }} style={styles.avatar} />
+      <Image source={{ uri:`${item.authorImage}` }} style={styles.avatar} />
       <View style={styles.commentContent}>
         <Text style={styles.name}>{item.authorName}</Text>
         <Text style={styles.comment}>{item.comment}</Text>

@@ -68,12 +68,13 @@ const Foryou = () => {
         <View style={styles.header}>
           {isUser ? (
             <Image
-              source={{ uri: `${IP}/media/profile/${item.userdetails.image}` }}
+              // source={{ uri: `${IP}/media/profile/${item.userdetails.image}` }}
+               source={{ uri: `${item.userdetails.image}` }}
               style={styles.avatar}
             />
           ) : (
             <Image
-              source={{ uri: `${IP}/media/profile/${item.companydetails.logo}` }}
+              source={{ uri: `${item.companydetails.logo}` }}
               style={styles.avatar}
             />
           )}
@@ -86,7 +87,7 @@ const Foryou = () => {
 
         {/* Media */}
         {item.media ? (
-          <Image source={{ uri: `${IP}/media/post/${item.media}` }} style={styles.image} />
+          <Image source={{ uri: `${item.media}` }} style={styles.image} />
         ) : (
           <View style={[styles.image, styles.placeholder]}>
             <Text style={{ color: '#999' }}>No Image</Text>

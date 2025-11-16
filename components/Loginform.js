@@ -65,7 +65,7 @@ const navigation=useNavigation()
 
         <View style={{gap:5}}>
          <Button title='Login' onPress={handleSubmit} disabled={loading}></Button> 
-          <Button title='Register' onPress={()=>navigation.navigate('register')} disabled={loading} color={"gray"}></Button>
+          <Button title='Register' onPress={()=>navigation.navigate('register')} color={"gray"}></Button>
           </View>
         </View>
 

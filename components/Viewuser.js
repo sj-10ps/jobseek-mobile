@@ -76,7 +76,7 @@ const handlefollow=async()=>{
       {
         profiledata&&
          <View style={styles.profileHeader}>
-        <Image source={profiledata.image?{ uri: `${IP}/media/profile/${profiledata.image}` }:''} style={styles.profileImage} />
+        <Image source={profiledata.image?{ uri: `${profiledata.image}` }:''} style={styles.profileImage} />
         <Text style={styles.name}>{profiledata.firstname} {profiledata.lastname}</Text>
         <Text style={styles.title}>{profiledata.professionaltitle}</Text>
         <Text style={styles.email}>{profiledata.email}</Text>

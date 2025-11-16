@@ -70,7 +70,7 @@ const Viewcompany = ({ route }) => {
   return (
     <ScrollView style={styles.container} contentContainerStyle={{ padding: 20 }}>
       {logo ? (
-        <Image source={{ uri: `${IP}/media/profile/${logo}` }} style={styles.logo} resizeMode="cover" />
+        <Image source={{ uri: `${logo}` }} style={styles.logo} resizeMode="cover" />
       ) : null}
 
       <Text style={styles.title}>{name}</Text>

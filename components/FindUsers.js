@@ -45,7 +45,7 @@ const FindUsers = () => {
     
     <Pressable onPress={()=>navigation('viewuser',{otheruserid:item._id,otherlogid:item.login})}>
     <View style={styles.userContainer} >
-      <Image source={{ uri: `${IP}/media/profile/${item.image}` }} style={styles.avatar} />
+      <Image source={{ uri: `${item.image}` }} style={styles.avatar} />
       <View>
         <Text style={styles.name}>{item.firstname} {item.lastname}</Text>
         <Text style={styles.title}>{item.professionaltitle}</Text>
@@ -58,7 +58,7 @@ const FindUsers = () => {
           return(
             <Pressable onPress={()=>navigation('viewcompany',{comid:item._id,comlogid:item.login})}>
             <View style={styles.userContainer}>
-      <Image source={{uri: `${IP}/media/profile/${item.logo}`  }} style={styles.avatar} />
+      <Image source={{uri: `${item.logo}`  }} style={styles.avatar} />
       <View>
         <Text style={styles.name}>{item.name} </Text>
        

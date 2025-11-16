@@ -34,7 +34,7 @@ const Userminiprofile = () => {
             {loading||followcountloading&&<Text>fetching details...</Text>}
          
             {profiledata&&(<>
-             <Image source={{uri:`${IP}/media/profile/${profiledata.image}`}} style={{height:100,width:100,borderRadius:50}}></Image>
+             <Image source={{uri:`${profiledata.image}`}} style={{height:100,width:100,borderRadius:50}}></Image>
              <Text>{profiledata.firstname} {profiledata.lastname}</Text>
              <Text>{profiledata.email}</Text>
                  <Pressable onPress={()=>navigater('friends')}>

@@ -61,7 +61,7 @@ const handlesearch=(text)=>{
     <View style={styles.card}>
       <View style={styles.header}>
         <Image
-          source={{ uri: `${IP}/media/profile/${item.company.logo}` || "" }}
+          source={{ uri: `${item.company.logo}` || "" }}
           style={styles.logo}
         />
    

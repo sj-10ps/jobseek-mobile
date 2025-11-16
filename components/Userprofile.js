@@ -86,7 +86,7 @@ const Userprofile = () => {
         profiledata&&
          <View style={styles.profileHeader}>
           <Pressable onPress={handleimagechange}>
-        <Image source={profiledata.image?{ uri: `${IP}/media/profile/${profiledata.image}` }:''} style={styles.profileImage} /></Pressable>
+        <Image source={profiledata.image?{ uri: `${profiledata.image}` }:''} style={styles.profileImage} /></Pressable>
         <Text style={styles.name}>{profiledata.firstname} {profiledata.lastname}</Text>
         <Text style={styles.title}>{profiledata.professionaltitle}</Text>
         <Text style={styles.email}>{profiledata.email}</Text>

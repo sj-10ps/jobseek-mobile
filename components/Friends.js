@@ -22,7 +22,7 @@ const Friends = () => {
                return(
                 <Pressable onPress={()=>navigate(`viewuser`,{otherlogid:item.data.logid,otheruserid:item.data.id})}>
             <View style={styles.renderitemcontainer}>
-              <Image style={styles.renderitemimage} source={{uri:`${IP}/media/profile/${item.data.image}`}}></Image>
+              <Image style={styles.renderitemimage} source={{uri:`${item.data.image}`}}></Image>
               <Text style={{fontSize:17,fontWeight:'bold'}}>{item.data.firstname} {item.data.lastname}</Text>
             </View>
             </Pressable>
@@ -32,7 +32,7 @@ const Friends = () => {
             return(
                  <Pressable onPress={()=>navigate(`viewcompany`,{comlogid:item.data.logid,comid:item.data.id})}>
                 <View style={styles.renderitemcontainer}>
-              <Image style={styles.renderitemimage} source={{uri:`${IP}/media/profile/${item.data.logo}`}}></Image>
+              <Image style={styles.renderitemimage} source={{uri:`${item.data.logo}`}}></Image>
               <Text style={{fontSize:17,fontWeight:'bold'}}>{item.data.name}</Text>
             </View>
             </Pressable>
